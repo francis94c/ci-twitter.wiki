@@ -39,3 +39,19 @@ __Example__:
 ```php
 $this->twitter->setAccessToken("6253282-eWudHldSbIaelX7swmsiHImEL4KinwaGloHANdrY");
 ```
+
+----
+
+__Method:__ ```setAccessTokenSecret($access_token_secret)```
+
+| Parameter                     | Description                                                              |
+| ----------------------------- | ------------------------------------------------------------------------ |
+| ```$access_token_secret (string)```  | The access token secret for the twitter account you intend to act on behalf of. |
+
+__Ruturns__: Null
+
+__Example__:
+
+```php
+$this->twitter->setAccessTokenSecret("afd53vd6637ur7s8ufsjf9sfffjsrssnljnvlss");
+```
