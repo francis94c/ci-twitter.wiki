@@ -55,3 +55,31 @@ __Example__:
 ```php
 $this->twitter->setAccessTokenSecret("afd53vd6637ur7s8ufsjf9sfffjsrssnljnvlss");
 ```
+
+__Method:__ ```setApiKey($api_key)```
+
+| Parameter                     | Description                                                              |
+| ----------------------------- | ------------------------------------------------------------------------ |
+| ```$api_key (string)```       | The api key for the twitter account you intend to act on behalf of. |
+
+__Ruturns__: Null
+
+__Example__:
+
+```php
+$this->twitter->setApiKey("kgfgshshnun38y5838m88mmhduhrsuc");
+```
+
+__Method:__ ```setApiKeySecret($api_key_secret)```
+
+| Parameter                     | Description                                                              |
+| ----------------------------- | ------------------------------------------------------------------------ |
+| ```$api_key_secret (string)```  | The api key secret for the twitter account you intend to act on behalf of. |
+
+__Ruturns__: Null
+
+__Example__:
+
+```php
+$this->twitter->setApiKeySecret("hdhdbgfufsfhsufk945u9fmumr30883tcuuj");
+```
