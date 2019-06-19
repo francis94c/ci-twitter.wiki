@@ -2,7 +2,7 @@ Welcome to the ci-twitter wiki! Here we have the detailed documentation for all 
 
 ## Twitter Class ##
 
-__Method:__ ```initialize($params)```
+### Method: ```initialize($params)``` ###
 
 | Parameter              | Description                                                  |
 | ---------------------- | ------------------------------------------------------------ |
@@ -25,8 +25,7 @@ $this->twitter->initialize($params);
 You can also pass this array when loading the library.
 
 ----
-
-__Method:__ ```setAccessToken($access_token)```
+### Method: ```setAccessToken($access_token)``` ###
 
 | Parameter                     | Description                                                              |
 | ----------------------------- | ------------------------------------------------------------------------ |
@@ -41,8 +40,7 @@ $this->twitter->setAccessToken("6253282-eWudHldSbIaelX7swmsiHImEL4KinwaGloHANdrY
 ```
 
 ----
-
-__Method:__ ```setAccessTokenSecret($access_token_secret)```
+### Method: ```setAccessTokenSecret($access_token_secret)``` ###
 
 | Parameter                     | Description                                                              |
 | ----------------------------- | ------------------------------------------------------------------------ |
@@ -55,8 +53,7 @@ __Example__:
 ```php
 $this->twitter->setAccessTokenSecret("afd53vd6637ur7s8ufsjf9sfffjsrssnljnvlss");
 ```
-
-__Method:__ ```setApiKey($api_key)```
+### Method: ```setApiKey($api_key)``` ###
 
 | Parameter                     | Description                                                              |
 | ----------------------------- | ------------------------------------------------------------------------ |
@@ -69,8 +66,7 @@ __Example__:
 ```php
 $this->twitter->setApiKey("kgfgshshnun38y5838m88mmhduhrsuc");
 ```
-
-__Method:__ ```setApiKeySecret($api_key_secret)```
+### Method: ```setApiKeySecret($api_key_secret)``` ###
 
 | Parameter                     | Description                                                              |
 | ----------------------------- | ------------------------------------------------------------------------ |
